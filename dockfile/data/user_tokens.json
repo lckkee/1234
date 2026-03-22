@@ -1,0 +1,38 @@
+{
+  "魏凯歌": {
+    "token": "4630d9f57a544e5680dfb5b510a0ee35141",
+    "note": "",
+    "created_at": "2026-03-22 23:37:50",
+    "last_used": null,
+    "run_count": 0,
+    "last_run_date": null,
+    "max_runs_per_day": 2,
+    "auto_run": false,
+    "running": false,
+    "recordCode": null
+  },
+  "王博林": {
+    "token": "32176aa6e2cd48de9d8f980b17750bc9508",
+    "note": "",
+    "created_at": "2026-03-23 00:55:52",
+    "last_used": null,
+    "run_count": 0,
+    "last_run_date": null,
+    "max_runs_per_day": 2,
+    "auto_run": false,
+    "running": false,
+    "recordCode": null
+  },
+  "王琳": {
+    "token": "568e192f06aa4e428cb6270739cdd0bb886",
+    "note": "",
+    "created_at": "2026-03-23 01:02:47",
+    "last_used": null,
+    "run_count": 0,
+    "last_run_date": null,
+    "max_runs_per_day": 2,
+    "auto_run": false,
+    "running": false,
+    "recordCode": null
+  }
+}
